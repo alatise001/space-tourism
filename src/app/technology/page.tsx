@@ -6,11 +6,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Separator } from "@/components/ui/separator";
 
 export default function Technology() {
-  console.log(data);
   const [isCurrent, setIsCurrent] = React.useState("Launch vehicle");
 
   const currentTech = data.technology.filter((item) => item.name === isCurrent);
-  console.log(currentTech);
 
   return (
     <div className="flex flex-col gap-8 items-center justify-center md:flex-row">

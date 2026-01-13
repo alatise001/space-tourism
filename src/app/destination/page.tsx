@@ -8,13 +8,9 @@ import { Separator } from "@/components/ui/separator";
 export default function Destinations() {
   const [isCurrent, setIsCurrent] = React.useState("Moon");
 
-  console.log(data.destinations[0].name.toLowerCase());
-
   const currentDestination = data.destinations.filter(
     (item) => item.name === isCurrent
   );
-
-  console.log(currentDestination);
 
   return (
     <div className="flex flex-col gap-8 items-center justify-center md:flex-row md:justify-around">

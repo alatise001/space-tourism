@@ -6,11 +6,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Separator } from "@/components/ui/separator";
 
 export default function Crew() {
-  console.log(data);
   const [isCurrent, setIsCurrent] = React.useState("Douglas Hurley");
 
   const currentCrew = data.crew.filter((item) => item.name === isCurrent);
-  console.log(currentCrew);
 
   return (
     <div className="flex flex-col gap-8 items-center justify-center md:flex-row md:justify-around">

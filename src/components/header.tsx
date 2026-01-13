@@ -16,7 +16,6 @@ import { usePathname } from "next/navigation";
 
 export default function Header() {
   const pathname = usePathname();
-  console.log(pathname);
 
   return (
     <div className="fixed top-0 w-full h-20 md:h-[96px] flex items-center justify-between px-6 md:mt-10 md:pl-20 md:pr-0">
